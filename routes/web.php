@@ -317,3 +317,4 @@ Route::get('/session',function(Request $request){
     $request->session()->keep('message'); 
 	return $request->session()->all(); 
 });
+//post pezhman
