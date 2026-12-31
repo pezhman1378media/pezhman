@@ -7,14 +7,15 @@ use Illuminate\Contracts\Queue\ShouldQueue;
 
 use Illuminate\Queue\InteractsWithQueue;
 
-class PostViewCount Implements ShouldQueue;
+class PostViewCount Implements ShouldQueue
 {
     /**
      * Create the event listener.
      *
      * @return void
      */
-	 private $post;
+	private $post;
+	
     public function __construct()
     {
         

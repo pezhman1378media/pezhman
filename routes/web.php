@@ -318,3 +318,13 @@ Route::get('/session',function(Request $request){
 	return $request->session()->all(); 
 });
 //post pezhman
+route::prefix('fa')->group(function(){
+	App::setlocale('fa');
+	/* $locale = App::getlocale('');
+	if(App::isLocale('fa')){
+		}
+	dd('زبان فارسی شد'); */
+route::get('message',function(){
+	return view('message');
+});
+});
